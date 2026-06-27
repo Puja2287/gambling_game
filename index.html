@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess Number</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
+      integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="main-cont">
+      <h1>Gambling Game</h1>
+      <br />
+      <div id="players-container" class="d-flex p-3 m-3 w-75">
+        <div class="col-12 col-md-4 border border-info shadow p-2 mr-2 w-25">
+          <h2>Player 1</h2>
+
+          <p>Name: <span id="player1-name">Player 1</span></p>
+
+          <p>Balance: Rs. <span id="player1-bal">500</span></p>
+
+          <input type="number" id="player1-guess" placeholder="Enter guess" />
+        </div>
+
+        <div class="col-12 col-md-4 border border-info shadow p-2 mr-2 w-25">
+          <h2>Player 2</h2>
+
+          <p>Name: <span id="player2-name">Player 1</span></p>
+
+          <p>Balance: Rs. <span id="player2-bal">500</span></p>
+
+          <input type="number" id="player2-guess" placeholder="Enter guess" />
+        </div>
+
+        <div class="col-12 col-md-4 border border-info shadow p-2 mr-2 w-25">
+          <h2>Player 3</h2>
+
+          <p>Name: <span id="player3-name">Player 1</span></p>
+
+          <p>Balance: Rs. <span id="player3-bal">500</span></p>
+
+          <input type="number" id="player3-guess" placeholder="Enter guess" />
+        </div>
+      </div>
+
+      <br />
+      <div class="d-flex w-50 justify-content-center align-itmes-center">
+        <button
+          id="start-btn"
+          class="btn btn-primary mr-3 rounded p-2 w-25"
+          onclick="startGame()"
+        >
+          Start
+        </button>
+        <button
+          id="reset-btn"
+          class="btn btn-danger rounded p-2 w-25"
+          onclick="resetGame()"
+        >
+          Reset
+        </button>
+      </div>
+
+      <br />
+
+      <div class="d-flex w-50 justify-content-center align-itmes-center">
+        <p class="p-2 w-25">Random Number :</p>
+        <p id="random-number" class="p-2 w-25"></p>
+      </div>
+      <br />
+      <div class="d-flex w-50 justify-content-center align-itmes-center">
+        <p class="p-2 w-25">Winner :</p>
+        <p id="winner" class="p-2 w-25"></p>
+      </div>
+
+      <br />
+
+      <div class="d-flex w-50 justify-content-center align-itmes-center">
+        <p class="p-2 w-25">Application Earning :</p>
+        <p id="app-earning" class="p-2 w-25"></p>
+      </div>
+      <br />
+      <div
+        class="d-flex flex-column w-50 justify-content-center align-itmes-center"
+      >
+        <p class="p-2 w-100">Game History Table :</p>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Winner</th>
+              <th>Random Number</th>
+              <th>Prize</th>
+            </tr>
+          </thead>
+          <tbody id="history"></tbody>
+        </table>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
